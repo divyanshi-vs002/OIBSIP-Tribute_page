@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<!--
+  Tribute Page — Dr. A. P. J. Abdul Kalam
+  Pure HTML + CSS. No JavaScript. No frameworks.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Tribute to Dr. A. P. J. Abdul Kalam — The People's President</title>
+    <meta
+      name="description"
+      content="A tribute page honoring Dr. A. P. J. Abdul Kalam — scientist, teacher, and the 11th President of India."
+    />
+
+    <!-- Google Fonts: Playfair Display for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky top navigation -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark">K</span>
+          <span class="brand-text">A Tribute</span>
+        </a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#quote">Quote</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO SECTION -->
+      <section class="hero" aria-label="Hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">In Loving Memory · 1931 — 2015</p>
+          <h1 class="hero-title">
+            Dr. A. P. J. <span class="accent">Abdul Kalam</span>
+          </h1>
+          <p class="hero-sub">
+            Scientist. Teacher. Dreamer. The People's President of India.
+          </p>
+          <a href="#about" class="cta">Discover his story</a>
+        </div>
+      </section>
+
+      <!-- PORTRAIT / IMAGE SECTION -->
+      <section class="portrait-section" aria-label="Portrait">
+        <figure class="portrait-card">
+          <img
+            src="image.jpg"
+            alt="Portrait of Dr. A. P. J. Abdul Kalam, the 11th President of India"
+            loading="lazy"
+          />
+          <figcaption>
+            “Dream is not that which you see while sleeping, it is something
+            that does not let you sleep.”
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- BIOGRAPHY SECTION -->
+      <section id="about" class="section">
+        <div class="container">
+          <p class="section-eyebrow">Biography</p>
+          <h2 class="section-title">A life devoted to science and the nation</h2>
+
+          <article class="bio">
+            <p>
+              Avul Pakir Jainulabdeen Abdul Kalam was born on
+              <strong>15 October 1931</strong> in the temple town of
+              Rameswaram, Tamil Nadu. The son of a humble boat owner, he grew
+              up selling newspapers to support his family — yet carried within
+              him a quiet, unshakable curiosity about the sky.
+            </p>
+            <p>
+              He studied physics and aerospace engineering, and went on to
+              spend four decades as a scientist and science administrator at
+              the <em>Defence Research and Development Organisation (DRDO)</em>
+              and the <em>Indian Space Research Organisation (ISRO)</em>. He
+              was the chief architect of India's civilian space programme and
+              ballistic missile development, earning him the affectionate
+              title <span class="highlight">“Missile Man of India.”</span>
+            </p>
+            <p>
+              In 2002, he became the <strong>11th President of India</strong>,
+              and was known — perhaps more than anything — for the warmth he
+              brought to the office. He was, simply, the People's President.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- TIMELINE SECTION -->
+      <section id="timeline" class="section section-muted">
+        <div class="container">
+          <p class="section-eyebrow">Timeline</p>
+          <h2 class="section-title">Moments that shaped a life</h2>
+
+          <ol class="timeline" aria-label="Life timeline">
+            <li class="timeline-item">
+              <span class="timeline-year">1931</span>
+              <div class="timeline-body">
+                <h3>Born in Rameswaram</h3>
+                <p>
+                  Born into a modest Tamil Muslim family on the southern coast
+                  of India.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-year">1958</span>
+              <div class="timeline-body">
+                <h3>Joins DRDO</h3>
+                <p>
+                  Begins his scientific career designing a small hovercraft for
+                  the Indian Army.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-year">1980</span>
+              <div class="timeline-body">
+                <h3>Launches India's first satellite, Rohini</h3>
+                <p>
+                  As project director of SLV-III, places India among an elite
+                  group of space-faring nations.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-year">1998</span>
+              <div class="timeline-body">
+                <h3>Pokhran-II nuclear tests</h3>
+                <p>
+                  Plays a pivotal role as the chief scientific advisor, earning
+                  the title of Missile Man.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-year">2002</span>
+              <div class="timeline-body">
+                <h3>Becomes President of India</h3>
+                <p>
+                  Sworn in as the 11th President — celebrated for his humility
+                  and accessibility.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-year">2015</span>
+              <div class="timeline-body">
+                <h3>Passes away while teaching</h3>
+                <p>
+                  Collapses during a lecture at IIM Shillong — doing what he
+                  loved most: inspiring the young.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS SECTION -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <p class="section-eyebrow">Achievements</p>
+          <h2 class="section-title">A legacy etched in history</h2>
+
+          <div class="cards">
+            <article class="card">
+              <span class="card-badge">1981</span>
+              <h3>Padma Bhushan</h3>
+              <p>
+                Honoured by the Government of India for distinguished service
+                to the nation in science and engineering.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-badge">1990</span>
+              <h3>Padma Vibhushan</h3>
+              <p>
+                India's second-highest civilian award, recognising his work on
+                guided missile development.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-badge">1997</span>
+              <h3>Bharat Ratna</h3>
+              <p>
+                The highest civilian honour of India, for his unparalleled
+                contribution to science and the nation.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-badge">2002</span>
+              <h3>11th President of India</h3>
+              <p>
+                Elected with overwhelming support — a scientist becoming the
+                voice of a billion dreams.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-badge">Author</span>
+              <h3>Wings of Fire</h3>
+              <p>
+                Wrote bestsellers including <em>Wings of Fire</em> and
+                <em>Ignited Minds</em>, inspiring generations of students.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-badge">Teacher</span>
+              <h3>Mentor to millions</h3>
+              <p>
+                Spent his final years travelling to schools and universities —
+                because, he said, teaching was his true profession.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUOTE SECTION -->
+      <section id="quote" class="quote-section" aria-label="Quote">
+        <div class="container">
+          <blockquote class="quote">
+            <p>
+              “If you want to shine like a sun, first burn like a sun.”
+            </p>
+            <footer class="quote-author">— Dr. A. P. J. Abdul Kalam</footer>
+          </blockquote>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="footer-title">In remembrance of a gentle giant.</p>
+        <p class="footer-meta">
+          Built with care using only HTML &amp; CSS · A tribute page · ©
+          <span>2026</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
